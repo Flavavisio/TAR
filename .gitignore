@@ -1,0 +1,4 @@
+lume.db*
+*.sqlite*
+.env*
+__pycache__/

@@ -1,0 +1,1 @@
+self.addEventListener('fetch',ev=>{if(ev.request.mode==='navigate')ev.respondWith(fetch(ev.request).catch(()=>new Response('Sem ligação. Volte a ligar-se à Internet para aceder à consulta.',{headers:{'Content-Type':'text/plain;charset=utf-8'}})))})
